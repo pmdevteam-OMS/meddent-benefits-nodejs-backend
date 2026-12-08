@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "fullName": "Kishore Kumar",
+    "email": "kishorekumar.dev.it@gmail.com",
+    "emailVerified": true,
+    "phone": "",
+    "role": "Manager",
+    "department": "Administration",
+    "organization": "MEDDENT Benefits Accelerator",
+    "passwordHash": "$2b$12$DA6Im0aB.pvZgSa48pXYhu3zXjgpdNFyY7yoRcmoRxmYMJHXvAbJi",
+    "profileImage": "/uploads/profiles/profile-1792138483890.jpg",
+    "createdAt": "2026-10-16T07:24:25.195Z",
+    "updatedAt": "2026-11-30T14:21:08.632Z"
+  },
+  {
+    "id": 2,
+    "fullName": "Spidey",
+    "email": "kishore1815s@gmail.com",
+    "emailVerified": true,
+    "phone": "",
+    "role": "Hospital User",
+    "department": "",
+    "organization": "MEDDENT Benefits Accelerator",
+    "passwordHash": "$2b$12$DFX2DgN.ovSvn4MUJBlWr.coiFgHI0W7U4UXXDsKgaG2Iz28jwlqm",
+    "profileImage": "/uploads/profiles/profile-1792138629760.jpg",
+    "createdAt": "2026-10-16T08:15:25.721Z",
+    "updatedAt": "2026-10-16T08:31:57.966Z"
+  },
+  {
+    "id": 3,
+    "fullName": "PM Dev Team",
+    "email": "pmdevteam@practicemetrix.com",
+    "emailVerified": true,
+    "phone": "",
+    "role": "Hospital User",
+    "department": "",
+    "organization": "MEDDENT Benefits Accelerator",
+    "passwordHash": "$2b$12$F4eFDaWqDk2CEphd40yi/.WbDS7Ke5HCiKw4isu1fYHldFsS0ADAy",
+    "profileImage": null,
+    "createdAt": "2026-11-30T15:32:56.927Z",
+    "updatedAt": "2026-12-04T12:31:24.348Z"
+  }
+]
